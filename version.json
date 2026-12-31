@@ -1,8 +1,8 @@
 {
  "android": {
-  "code": 25,
-  "name": "3.8",
-  "sha256": "8a0f36bf6a33dedf68081dbc5a3a1af804fb019bb4fb8d19e7b0328313e2efe8"
+  "code": 26,
+  "name": "3.9",
+  "sha256": "57f08e32bb51a583020ef29f44c3c6c955b7a0e32a1db10bc9b1a2e4661d94be"
  },
  "desktop": {
   "build": 4,
