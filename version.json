@@ -5,9 +5,9 @@
   "sha256": "434f4149728a613e250d8de5ac2272a80b0b0121957a8cefd12260cdfffe1d26"
  },
  "desktop": {
-  "build": 2,
-  "name": "3.3",
-  "sha256": "96308b15efb249153ebc6f9f54d5e8dd4e5cd51ac139816ccb231d5c8a5816f5",
-  "sig": "TJGI1tvoB8iJK+Y5V99II51omkFVTMyglDHiHNYvPY8oo1IPIPVTuJchtheV0wgbr4EO8RN8dFcjIA5cC2y1Bw=="
+  "build": 3,
+  "name": "3.4",
+  "sha256": "2a70b6e8deb62e31afb9aa1425fbf609588af68fad3b04548948ca11116664b3",
+  "sig": "5JlyHmWGAT+Orn9YrXv5ODYFWgYQBCBId2we2S32gv7MU+A5gdKvdLCR/OGGiJh7S5D5ZI24HUc/UEq5BI65AA=="
  }
 }
