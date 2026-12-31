@@ -1,0 +1,13 @@
+{
+ "android": {
+  "code": 20,
+  "name": "3.2",
+  "sha256": "e5f18a7a6f8162a1ca16228c5c278b7ad91767fb97583b2ec86c3f6abf984cea"
+ },
+ "desktop": {
+  "build": 1,
+  "name": "3.2",
+  "sha256": "0526472e67a39b386731bba7b8ee1eb80feb7adaa67da372b6d792e17cf29b38",
+  "sig": "ub0I98GJUpcagAPivmcTvdSiA0kgyU9zWkXBTYkLphqzvhqdu8DXPyPHshhgblM/fvYQjiupoOXdPhF7v38bAw=="
+ }
+}
