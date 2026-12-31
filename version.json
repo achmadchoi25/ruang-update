@@ -1,13 +1,13 @@
 {
  "android": {
-  "code": 23,
-  "name": "3.6",
-  "sha256": "2b7ab446428af87b03d47df3782e728c035a6a511aaf93cff842d8af89b5ff13"
+  "code": 24,
+  "name": "3.7",
+  "sha256": "a67e6eeb06c01231ce80fa3b405914dbca3c8ceb54c9382836f92c40d4702dbb"
  },
  "desktop": {
-  "build": 3,
-  "name": "3.4",
-  "sha256": "2a70b6e8deb62e31afb9aa1425fbf609588af68fad3b04548948ca11116664b3",
-  "sig": "5JlyHmWGAT+Orn9YrXv5ODYFWgYQBCBId2we2S32gv7MU+A5gdKvdLCR/OGGiJh7S5D5ZI24HUc/UEq5BI65AA=="
+  "build": 4,
+  "name": "3.7",
+  "sha256": "ee99ffb54cd257dce6a53e36527fd782f831d7c6756e766121e5fe5061fc849d",
+  "sig": "AxUAe66RyikBzCSFLmteJqCepCNpt+XMBATq6N8KeixoAQ1Tx1q5DgFwzigUDy9sB+O1B/iAo7J7QgkRx2FMBg=="
  }
 }
